@@ -1,0 +1,10 @@
+data/raw/
+reports/*.sqlite
+reports/*.sqlite-*
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example

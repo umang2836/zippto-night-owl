@@ -1,0 +1,16 @@
+{
+  "selected": "naive",
+  "trend_mae": 127.30952380952363,
+  "naive_mae": 84.5,
+  "historical_weeks": [
+    3946.0,
+    3766.0,
+    3791.0,
+    3560.0,
+    3538.0,
+    3637.0,
+    3567.0,
+    3538.0
+  ],
+  "interval": "Approximate model-based 95% prediction intervals; only eight history points."
+}

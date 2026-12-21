@@ -1,0 +1,19 @@
+ZIPPTO NIGHT OWL — COMPLETE UPDATED PROJECT
+
+1. Extract this ZIP. Open the zippto-night-owl folder in VS Code.
+2. If you configured Gemini in the previous project folder, copy your existing
+   .streamlit/secrets.toml into this project's .streamlit folder. Alternatively,
+   copy the provided secrets.toml.example to secrets.toml and insert your own
+   key privately. Never upload the real secrets.toml to GitHub.
+3. In the VS Code terminal run:
+      python -m pip install -r requirements.txt
+      python -m streamlit run app.py
+4. Open Ask the data. Test "Tell me about Zippto" and
+   "Compare night and day AOV; did the offer wear off?"
+   The Gemini label confirms a successful model plan; the Rule-based fallback
+   label means Gemini did not produce a valid response.
+5. The cleaned SQLite database is included for immediate local use. It is
+   gitignored along with raw data and secrets. Do not force-add any of them.
+   Public deployment can rebuild the database from the source ZIP.
+6. To run checks: python -m unittest discover -s tests -v
+7. Read README.md for GitHub and Streamlit Cloud publishing instructions.

@@ -1,0 +1,79 @@
+{
+  "assigned_free": 21098,
+  "assigned_control": 20902,
+  "sample_ratio_mismatch_p": 0.33887923920748797,
+  "city_balance_chi2_p": 0.4924894781041237,
+  "city_counts": {
+    "control": {
+      "Bengaluru": 7119,
+      "Gurugram": 3798,
+      "Hyderabad": 3731,
+      "Mumbai": 6254
+    },
+    "free_delivery": {
+      "Bengaluru": 7255,
+      "Gurugram": 3729,
+      "Hyderabad": 3727,
+      "Mumbai": 6387
+    }
+  },
+  "balance": [
+    {
+      "scope": "pre-launch balance",
+      "metric": "pre_orders",
+      "free": 3.40757417764717,
+      "control": 3.4141230504257964,
+      "difference": -0.006548872778626258,
+      "ci_low": -0.0648290719398331,
+      "ci_high": 0.051731326382580586,
+      "p_value": 0.8256813902954211,
+      "lift_pct": -0.1918171279095962
+    },
+    {
+      "scope": "pre-launch balance",
+      "metric": "pre_gmv",
+      "free": 1961.7794449710875,
+      "control": 1972.910631996938,
+      "difference": -11.131187025850522,
+      "ci_low": -46.188276875840394,
+      "ci_high": 23.92590282413935,
+      "p_value": 0.5337231001392787,
+      "lift_pct": -0.5642012793343697
+    },
+    {
+      "scope": "pre-launch balance",
+      "metric": "pre_active",
+      "free": 0.8681865579675798,
+      "control": 0.8576691225720027,
+      "difference": 0.010517435395577146,
+      "ci_low": 0.003938966099861059,
+      "ci_high": 0.017095904691293233,
+      "p_value": 0.001727862494952777,
+      "lift_pct": 1.2262812218349612
+    },
+    {
+      "scope": "pre-launch balance",
+      "metric": "signup_age_days",
+      "free": 253.61716750402883,
+      "control": 256.56879724428285,
+      "difference": -2.9516297402540204,
+      "ci_low": -5.161402926572066,
+      "ci_high": -0.7418565539359752,
+      "p_value": 0.008847049709197698,
+      "lift_pct": -1.1504242807217633
+    }
+  ],
+  "night_fee_free": 0.0,
+  "night_fee_control": 25.0,
+  "novelty": {
+    "scope": "novelty difference-in-differences",
+    "metric": "late minus early weekly orders",
+    "free": -0.01827187411129017,
+    "control": 0.003923069562721271,
+    "difference": -0.02219494367401144,
+    "ci_low": -0.027894445871286404,
+    "ci_high": -0.016495441476736473,
+    "p_value": 2.347921843834108e-14,
+    "lift_pct": -565.7545276514476
+  }
+}

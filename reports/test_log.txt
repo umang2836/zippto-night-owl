@@ -1,0 +1,28 @@
+test_bad_multi_response_rejects_every_plan (test_chatbot.ChatbotTests.test_bad_multi_response_rejects_every_plan) ... ok
+test_budget (test_chatbot.ChatbotTests.test_budget) ... ok
+test_city_night_margin (test_chatbot.ChatbotTests.test_city_night_margin) ... ok
+test_demo_label_and_fallback (test_chatbot.ChatbotTests.test_demo_label_and_fallback) ... ok
+test_grouped_day_night (test_chatbot.ChatbotTests.test_grouped_day_night) ... ok
+test_intersect_filters (test_chatbot.ChatbotTests.test_intersect_filters) ... ok
+test_invalid_model_outputs (test_chatbot.ChatbotTests.test_invalid_model_outputs) ... ok
+test_mock_provider_real_request_contract (test_chatbot.ChatbotTests.test_mock_provider_real_request_contract) ... ok
+test_multi_model_response (test_chatbot.ChatbotTests.test_multi_model_response) ... ok
+test_multi_question_fallback_and_novelty (test_chatbot.ChatbotTests.test_multi_question_fallback_and_novelty) ... ok
+test_night_share_denominator (test_chatbot.ChatbotTests.test_night_share_denominator) ... ok
+test_official_answers_and_forecast (test_chatbot.ChatbotTests.test_official_answers_and_forecast) ... ok
+test_project_overview (test_chatbot.ChatbotTests.test_project_overview) ... ok
+test_quota_failure_does_not_retry_or_leak_key (test_chatbot.ChatbotTests.test_quota_failure_does_not_retry_or_leak_key) ... ok
+test_transient_http_retry_counts_each_attempt (test_chatbot.ChatbotTests.test_transient_http_retry_counts_each_attempt) ... ok
+test_truncated_model_response (test_chatbot.ChatbotTests.test_truncated_model_response) ... ok
+test_answers_pandas (test_outputs.VerifiedOutputs.test_answers_pandas) ... ok
+test_clean_count (test_outputs.VerifiedOutputs.test_clean_count) ... ok
+test_cost_ledger (test_outputs.VerifiedOutputs.test_cost_ledger) ... ok
+test_itt_denominator (test_outputs.VerifiedOutputs.test_itt_denominator) ... ok
+test_night_window (test_outputs.VerifiedOutputs.test_night_window) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 9.142s
+
+OK
+
+Streamlit UI integration: PASS (Gemini overview, compound request, labeled provider-error fallback; mocked provider)
